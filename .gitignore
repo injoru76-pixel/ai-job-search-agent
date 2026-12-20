@@ -1,0 +1,22 @@
+# Secrets and personal data (configured locally via the web UI)
+.env
+.env.*
+!.env.example
+resume.json
+config.json
+jobs_history.db
+*.db
+*.db-*
+reports/
+hh_session/
+Arch/
+logs/
+*.log
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.tmp
